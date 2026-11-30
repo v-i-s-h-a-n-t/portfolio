@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   description:
     "Vishant Kumar is a software engineering student in Fiji. Explore his projects, technical skills, and education.",
   alternates: canonicalPath("/"),
+  icons: {
+    icon: [{ url: "/favicon.png", type: "image/png", sizes: "96x96" }],
+  },
   ...(siteUrl
     ? {
         openGraph: {

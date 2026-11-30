@@ -1,6 +1,6 @@
 # Vishant Kumar — Software Engineering Portfolio
 
-The source for Vishant Kumar's personal software engineering portfolio. The `vk.` identity brings together selected projects, verified technical skills, academic background, and ways to connect in a compact, responsive site.
+I'm Vishant, a software engineering student in Fiji. This is the code for my portfolio, where I share the projects I've worked on, the tools I use, and a bit about my studies.
 
 ## What the site includes
 

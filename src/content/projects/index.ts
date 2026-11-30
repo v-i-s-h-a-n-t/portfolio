@@ -7,6 +7,9 @@ import AntibioticResistanceAnalysis, {
 import DistributedWorkerCluster, {
   metadata as distributedWorkerMetadata,
 } from "@/content/projects/distributed-worker-cluster.mdx";
+import DistributedJobProcessingSystemV2, {
+  metadata as distributedJobProcessingV2Metadata,
+} from "@/content/projects/distributed-job-processing-system-v2.mdx";
 import MentalHealthAndWellnessSystem, {
   metadata as mentalHealthMetadata,
 } from "@/content/projects/mental-health-and-wellness-system.mdx";
@@ -16,6 +19,12 @@ import SearchAlgorithmsAnalysisSystem, {
 import StudentAdministrationSystem, {
   metadata as studentAdministrationMetadata,
 } from "@/content/projects/student-administration-system.mdx";
+import SocketFileTransfer, {
+  metadata as socketFileTransferMetadata,
+} from "@/content/projects/socket-file-transfer.mdx";
+import TspAlgorithmAnalysis, {
+  metadata as tspAlgorithmAnalysisMetadata,
+} from "@/content/projects/tsp-algorithm-analysis.mdx";
 import type { MDXContentModule, ProjectContentMetadata } from "@/content/types";
 import {
   validateProjectContentMetadata,
@@ -38,6 +47,12 @@ const sourceModules: MDXContentModule<unknown>[] = [
     default: SearchAlgorithmsAnalysisSystem,
   },
   { metadata: mentalHealthMetadata, default: MentalHealthAndWellnessSystem },
+  {
+    metadata: distributedJobProcessingV2Metadata,
+    default: DistributedJobProcessingSystemV2,
+  },
+  { metadata: socketFileTransferMetadata, default: SocketFileTransfer },
+  { metadata: tspAlgorithmAnalysisMetadata, default: TspAlgorithmAnalysis },
 ];
 
 export type ProjectContentEntry = {

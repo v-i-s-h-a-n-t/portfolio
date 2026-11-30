@@ -1,9 +1,10 @@
 export const metadata = {
   title: "Distributed Job Processing System V2",
   slug: "distributed-job-processing-system-v2",
-  description: "A distributed job processing system project hosted on GitHub.",
+  description:
+    "A Java gRPC cluster that elects a coordinator, distributes jobs across workers, and resumes work after coordinator failure.",
   category: "Distributed systems",
-  technologies: [],
+  technologies: ["Java 17", "gRPC", "Protocol Buffers", "Maven"],
   featured: false,
   publicationStatus: "published",
   repositoryUrl:
@@ -12,4 +13,46 @@ export const metadata = {
 
 ## Overview
 
-The public repository contains the `CS324-A2` project folder. It does not currently provide a README, so further implementation details are not documented here.
+CS324-A2 DistriLab is a distributed computing cluster. Processes communicate through gRPC and Protocol Buffers. Workers form an unstructured network, elect a coordinator, and process jobs submitted by multiple clients using Java threads.
+
+## Objectives and requirements
+
+- Register workers with a bootstrap membership service and link each new worker to a random active peer.
+- Submit concurrent `MAX`, `PRIMECOUNT`, and `PRIMESUM` jobs through a client GUI, using direct input or CSV files.
+- Split jobs across available workers and stream checkpoint-based progress to clients.
+- Recover unfinished jobs when a worker or coordinator fails.
+
+## Architecture
+
+The bootstrap service tracks live workers through registration, heartbeats, and a membership stream. Election-capable worker nodes execute tasks and participate in a gRPC election. An election message floods the worker network, and each subtree returns its best candidate. The winner is chosen by replicated progress, then the lowest Job Allocation Counter, then the highest worker ID. A coordinator announcement propagates the result to reachable workers.
+
+The coordinator partitions jobs, dispatches tasks to workers, and replicates job state to followers after changes. A new leader can collect peer snapshots, keep completed results, reassign running tasks, and resume unfinished jobs. Terms rotate after at most five job admissions or end early when the coordinator fails. Monotonic terms and a majority heartbeat lease help prevent conflicting leaders from admitting jobs.
+
+## Client and progress
+
+The GUI shows live worker membership, accepts multiple jobs, and streams progress over gRPC. List jobs report completed tasks; `PRIMESUM` reports the processed fraction of its input range. Selecting a progress bar shows per-worker counts and task details, including partition, status, attempt, and result. The view continues to update across coordinator failover.
+
+## Failure handling
+
+The bootstrap service removes workers after missed heartbeats or repeated task transport failures. Coordinators prune departed neighbours, retry failed tasks, and reassign work left running by a failed worker. For `PRIMESUM`, bounded chunks are checkpointed, timed-out chunks can be split into smaller ranges, and sums use arbitrary-precision decimal integers. Job state remains in memory, so losing every coordinator's state loses the job.
+
+## Technical diagram
+
+<MermaidDiagram
+  title="DistriLab job and recovery flow"
+  description="The client discovers workers through bootstrap, submits jobs to an elected coordinator, receives streamed progress, and continues after a follower recovers replicated job state."
+  code={`flowchart LR
+    Client[Client GUI] -->|discover| Bootstrap[Bootstrap membership service]
+    Bootstrap -->|membership stream| Workers[Worker overlay]
+    Workers -->|election flood| Leader[Coordinator]
+    Client -->|submit job| Leader
+    Leader -->|partitioned tasks| Workers
+    Workers -->|results| Leader
+    Leader -->|stream progress| Client
+    Leader -->|replicate state| Followers[Follower nodes]
+    Followers -->|recover after failure| Leader`}
+/>
+
+## Testing
+
+The README documents `mvn test`. Named test classes cover gRPC membership, election agreement and term rotation, scheduling, progress streaming, client discovery, and coordinator failover. No test-run result was supplied with the README.

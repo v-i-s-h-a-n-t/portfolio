@@ -112,8 +112,8 @@ accurate project descriptions. Do not invent metrics, outcomes, or links.
 
 ### 5. Technical Toolkit
 
-Four compact cards in a two-column grid. Group verified skills into clear
-categories; category names and skill lists remain pending supplied content.
+Cards in a two-column grid group the skills listed in the GitHub profile
+README. Keep categories readable on small screens and avoid repeating skills.
 
 ### 6. My Journey
 

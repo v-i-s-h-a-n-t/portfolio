@@ -9,27 +9,17 @@ const subscribeToNothing = () => () => {};
 const getClientSnapshot = () => true;
 const getServerSnapshot = () => false;
 
-function getNextTheme(theme: string | undefined) {
-  if (theme === "light") return "dark";
-  if (theme === "dark") return "system";
-  return "light";
-}
-
 export function ThemeToggle() {
-  const { resolvedTheme, setTheme, theme } = useTheme();
+  const { resolvedTheme, setTheme } = useTheme();
   const mounted = useSyncExternalStore(
     subscribeToNothing,
     getClientSnapshot,
     getServerSnapshot,
   );
 
-  const nextTheme = getNextTheme(theme);
-  const currentThemeLabel =
-    theme === "system"
-      ? `System${resolvedTheme ? ` (${resolvedTheme})` : ""}`
-      : (theme ?? "System");
+  const nextTheme = resolvedTheme === "dark" ? "light" : "dark";
   const label = mounted
-    ? `Theme: ${currentThemeLabel}. Activate to use ${nextTheme}.`
+    ? `Theme: ${resolvedTheme ?? "system"}. Activate to use ${nextTheme}.`
     : "Change color theme";
 
   return (

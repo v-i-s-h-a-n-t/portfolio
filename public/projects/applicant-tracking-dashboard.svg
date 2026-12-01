@@ -1,231 +1,98 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
-  <title>Applicant tracking dashboard illustration</title>
+  <title>USP applicant tracking administrator review concept</title>
   <desc>
-    An original conceptual dashboard illustration with summary cards and
-    candidate rows. It is not a screenshot of a real application.
+    Original interface concept showing job approvals, candidate applications,
+    and AI-assisted review categories. It is not a screenshot or real candidate data.
   </desc>
-  <rect
-    x="10"
-    y="10"
-    width="940"
-    height="520"
-    rx="24"
-    fill="#172425"
-    stroke="#344447"
-    stroke-width="2"
-  />
-  <rect
-    x="52"
-    y="54"
-    width="856"
-    height="432"
-    rx="22"
-    fill="#101819"
-    stroke="#405D5B"
-    stroke-width="3"
-  />
-  <path
-    d="M74 55h150v430H74c-12.15 0-22-9.85-22-22V77c0-12.15 9.85-22 22-22Z"
-    fill="#203536"
-  />
-  <rect
-    x="78"
-    y="83"
-    width="28"
-    height="28"
-    rx="8"
-    fill="#2DD4BF"
-    fill-opacity=".18"
-  />
-  <path
-    d="M87 97h10m-5-5v10"
-    stroke="#74E4D5"
-    stroke-width="2"
-    stroke-linecap="round"
-  />
-  <rect
-    x="118"
-    y="88"
-    width="72"
-    height="7"
-    rx="3.5"
-    fill="#C4DCD8"
-    fill-opacity=".76"
-  />
-  <rect
-    x="118"
-    y="101"
-    width="48"
-    height="5"
-    rx="2.5"
-    fill="#75918D"
-    fill-opacity=".7"
-  />
-  <rect
-    x="78"
-    y="143"
-    width="116"
-    height="30"
-    rx="8"
-    fill="#2DD4BF"
-    fill-opacity=".12"
-  />
-  <rect x="88" y="154" width="11" height="9" rx="2" fill="#2DD4BF" />
-  <rect x="108" y="155" width="60" height="7" rx="3.5" fill="#B6D0CC" />
-  <rect x="88" y="196" width="82" height="7" rx="3.5" fill="#71908B" />
-  <rect x="88" y="236" width="93" height="7" rx="3.5" fill="#71908B" />
-  <rect x="88" y="276" width="72" height="7" rx="3.5" fill="#71908B" />
-  <rect x="88" y="316" width="88" height="7" rx="3.5" fill="#71908B" />
-  <rect x="88" y="356" width="78" height="7" rx="3.5" fill="#71908B" />
-  <rect x="250" y="78" width="126" height="22" rx="11" fill="#25393A" />
-  <circle cx="263" cy="89" r="3" fill="#2DD4BF" />
-  <text
-    x="273"
-    y="92"
-    fill="#A8C7C2"
-    font-family="Arial, sans-serif"
-    font-size="9"
-    font-weight="700"
-    letter-spacing="1"
-  >
-    UI CONCEPT
-  </text>
-  <rect
-    x="250"
-    y="117"
-    width="195"
-    height="10"
-    rx="5"
-    fill="#D5E6E3"
-    fill-opacity=".9"
-  />
-  <rect
-    x="250"
-    y="137"
-    width="128"
-    height="6"
-    rx="3"
-    fill="#809996"
-    fill-opacity=".78"
-  />
-  <rect x="250" y="166" width="190" height="94" rx="14" fill="#203536" />
-  <rect x="456" y="166" width="190" height="94" rx="14" fill="#203536" />
-  <rect x="662" y="166" width="190" height="94" rx="14" fill="#203536" />
-  <rect x="266" y="183" width="35" height="7" rx="3.5" fill="#72928D" />
-  <rect x="472" y="183" width="35" height="7" rx="3.5" fill="#72928D" />
-  <rect x="678" y="183" width="35" height="7" rx="3.5" fill="#72928D" />
-  <rect
-    x="266"
-    y="207"
-    width="72"
-    height="9"
-    rx="4.5"
-    fill="#2DD4BF"
-    fill-opacity=".8"
-  />
-  <rect
-    x="472"
-    y="207"
-    width="82"
-    height="9"
-    rx="4.5"
-    fill="#2DD4BF"
-    fill-opacity=".8"
-  />
-  <rect
-    x="678"
-    y="207"
-    width="61"
-    height="9"
-    rx="4.5"
-    fill="#2DD4BF"
-    fill-opacity=".8"
-  />
-  <rect x="266" y="232" width="104" height="6" rx="3" fill="#627E7A" />
-  <rect x="472" y="232" width="92" height="6" rx="3" fill="#627E7A" />
-  <rect x="678" y="232" width="115" height="6" rx="3" fill="#627E7A" />
-  <rect x="250" y="283" width="602" height="34" rx="9" fill="#1B2A2B" />
-  <rect x="250" y="327" width="602" height="34" rx="9" fill="#1B2A2B" />
-  <rect x="250" y="371" width="602" height="34" rx="9" fill="#1B2A2B" />
-  <rect x="250" y="415" width="602" height="34" rx="9" fill="#1B2A2B" />
-  <circle cx="270" cy="300" r="5" fill="#2DD4BF" />
-  <circle cx="270" cy="344" r="5" fill="#D8B56D" />
-  <circle cx="270" cy="388" r="5" fill="#8EB8B0" />
-  <circle cx="270" cy="432" r="5" fill="#2DD4BF" />
-  <rect
-    x="286"
-    y="296"
-    width="111"
-    height="7"
-    rx="3.5"
-    fill="#B8D0CC"
-    fill-opacity=".72"
-  />
-  <rect
-    x="286"
-    y="340"
-    width="126"
-    height="7"
-    rx="3.5"
-    fill="#B8D0CC"
-    fill-opacity=".72"
-  />
-  <rect
-    x="286"
-    y="384"
-    width="101"
-    height="7"
-    rx="3.5"
-    fill="#B8D0CC"
-    fill-opacity=".72"
-  />
-  <rect
-    x="286"
-    y="428"
-    width="118"
-    height="7"
-    rx="3.5"
-    fill="#B8D0CC"
-    fill-opacity=".72"
-  />
-  <rect
-    x="760"
-    y="294"
-    width="68"
-    height="12"
-    rx="6"
-    fill="#2DD4BF"
-    fill-opacity=".2"
-  />
-  <rect
-    x="760"
-    y="338"
-    width="68"
-    height="12"
-    rx="6"
-    fill="#D8B56D"
-    fill-opacity=".2"
-  />
-  <rect
-    x="760"
-    y="382"
-    width="68"
-    height="12"
-    rx="6"
-    fill="#8EB8B0"
-    fill-opacity=".2"
-  />
-  <rect
-    x="760"
-    y="426"
-    width="68"
-    height="12"
-    rx="6"
-    fill="#2DD4BF"
-    fill-opacity=".2"
-  />
-  <circle cx="771" cy="300" r="3" fill="#2DD4BF" />
-  <circle cx="771" cy="344" r="3" fill="#D8B56D" />
-  <circle cx="771" cy="388" r="3" fill="#8EB8B0" />
-  <circle cx="771" cy="432" r="3" fill="#2DD4BF" />
+  <rect x="10" y="10" width="940" height="520" rx="24" fill="#172425" stroke="#344447" stroke-width="2" />
+  <rect x="30" y="30" width="900" height="480" rx="20" fill="#101819" stroke="#405D5B" stroke-width="2" />
+
+  <!-- Product bar -->
+  <rect x="30" y="30" width="900" height="58" rx="20" fill="#1B2E2F" />
+  <path d="M30 68h900v20H30z" fill="#1B2E2F" />
+  <rect x="51" y="49" width="27" height="23" rx="6" fill="#2DD4BF" />
+  <text x="64.5" y="65" text-anchor="middle" fill="#10302D" font-family="Arial, sans-serif" font-size="12" font-weight="800">U</text>
+  <text x="91" y="65" fill="#E2F4F0" font-family="Arial, sans-serif" font-size="18" font-weight="700">USP ATS</text>
+  <rect x="751" y="47" width="153" height="24" rx="12" fill="#284846" />
+  <circle cx="766" cy="59" r="3" fill="#2DD4BF" />
+  <text x="778" y="63" fill="#BCE8DF" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">UI CONCEPT</text>
+
+  <!-- Administrator navigation -->
+  <rect x="30" y="88" width="175" height="422" fill="#192D2E" />
+  <text x="52" y="121" fill="#789A95" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">ADMIN WORKSPACE</text>
+  <text x="60" y="163" fill="#92ACA8" font-family="Arial, sans-serif" font-size="13">Overview</text>
+  <text x="60" y="205" fill="#92ACA8" font-family="Arial, sans-serif" font-size="13">Job postings</text>
+  <rect x="43" y="224" width="149" height="36" rx="9" fill="#28514D" />
+  <rect x="53" y="235" width="4" height="14" rx="2" fill="#2DD4BF" />
+  <text x="68" y="247" fill="#DCF4EE" font-family="Arial, sans-serif" font-size="13" font-weight="700">Applications</text>
+  <text x="60" y="289" fill="#92ACA8" font-family="Arial, sans-serif" font-size="13">Approvals</text>
+  <text x="60" y="331" fill="#92ACA8" font-family="Arial, sans-serif" font-size="13">Student profiles</text>
+  <path d="M52 465h130" stroke="#36504E" />
+  <text x="52" y="487" fill="#789A95" font-family="Arial, sans-serif" font-size="10">Microsoft Entra ID</text>
+
+  <!-- Applications workspace -->
+  <text x="231" y="129" fill="#DDF0EC" font-family="Arial, sans-serif" font-size="23" font-weight="700">Applications</text>
+  <text x="231" y="149" fill="#8AA9A3" font-family="Arial, sans-serif" font-size="12">Review student applications for USP roles</text>
+
+  <!-- Approval workflow callout -->
+  <rect x="231" y="171" width="451" height="51" rx="10" fill="#27352F" stroke="#746B48" />
+  <circle cx="252" cy="196.5" r="8" fill="#D8B56D" fill-opacity=".22" />
+  <path d="M252 192v5m0 4h.01" stroke="#EBC980" stroke-width="2" stroke-linecap="round" />
+  <text x="269" y="193" fill="#F1DEAF" font-family="Arial, sans-serif" font-size="12" font-weight="700">Job posting approval</text>
+  <text x="269" y="209" fill="#C3B895" font-family="Arial, sans-serif" font-size="11">Second administrator approval required</text>
+
+  <!-- Application filters and table -->
+  <rect x="231" y="241" width="284" height="34" rx="8" fill="#203536" stroke="#3D5855" />
+  <circle cx="250" cy="257" r="5" stroke="#82AAA3" stroke-width="2" />
+  <path d="m254 261 5 5" stroke="#82AAA3" stroke-width="2" stroke-linecap="round" />
+  <text x="269" y="262" fill="#8CAAA4" font-family="Arial, sans-serif" font-size="11">Search applications</text>
+  <rect x="526" y="241" width="156" height="34" rx="8" fill="#203536" stroke="#3D5855" />
+  <text x="541" y="262" fill="#B9D6D0" font-family="Arial, sans-serif" font-size="11">Application status</text>
+  <path d="m662 254 5 5 5-5" stroke="#B9D6D0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <rect x="231" y="291" width="451" height="184" rx="11" fill="#192A2B" stroke="#36504E" />
+  <text x="247" y="317" fill="#789B95" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">CANDIDATE</text>
+  <text x="445" y="317" fill="#789B95" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">APPLICATION</text>
+  <text x="585" y="317" fill="#789B95" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">STATUS</text>
+  <path d="M231 329h451M231 377h451M231 425h451" stroke="#36504E" />
+
+  <circle cx="261" cy="353" r="13" fill="#315B55" />
+  <text x="261" y="357" text-anchor="middle" fill="#C9EDE5" font-family="Arial, sans-serif" font-size="10" font-weight="700">A</text>
+  <text x="285" y="357" fill="#D4E7E3" font-family="Arial, sans-serif" font-size="12">Candidate A</text>
+  <text x="445" y="357" fill="#A3BDB7" font-family="Arial, sans-serif" font-size="11">USP role</text>
+  <rect x="578" y="341" width="85" height="23" rx="11" fill="#2B4D48" />
+  <text x="620.5" y="356" text-anchor="middle" fill="#B5EADF" font-family="Arial, sans-serif" font-size="10">In review</text>
+
+  <circle cx="261" cy="401" r="13" fill="#4F4B36" />
+  <text x="261" y="405" text-anchor="middle" fill="#F0DCAD" font-family="Arial, sans-serif" font-size="10" font-weight="700">B</text>
+  <text x="285" y="405" fill="#D4E7E3" font-family="Arial, sans-serif" font-size="12">Candidate B</text>
+  <text x="445" y="405" fill="#A3BDB7" font-family="Arial, sans-serif" font-size="11">USP role</text>
+  <rect x="578" y="389" width="85" height="23" rx="11" fill="#484432" />
+  <text x="620.5" y="404" text-anchor="middle" fill="#ECD69D" font-family="Arial, sans-serif" font-size="10">Submitted</text>
+
+  <circle cx="261" cy="449" r="13" fill="#315B55" />
+  <text x="261" y="453" text-anchor="middle" fill="#C9EDE5" font-family="Arial, sans-serif" font-size="10" font-weight="700">C</text>
+  <text x="285" y="453" fill="#D4E7E3" font-family="Arial, sans-serif" font-size="12">Candidate C</text>
+  <text x="445" y="453" fill="#A3BDB7" font-family="Arial, sans-serif" font-size="11">USP role</text>
+  <rect x="578" y="437" width="85" height="23" rx="11" fill="#2B4D48" />
+  <text x="620.5" y="452" text-anchor="middle" fill="#B5EADF" font-family="Arial, sans-serif" font-size="10">In review</text>
+
+  <!-- AI-assisted review detail -->
+  <rect x="703" y="108" width="204" height="367" rx="13" fill="#203536" stroke="#405D5B" />
+  <text x="721" y="137" fill="#DDF0EC" font-family="Arial, sans-serif" font-size="16" font-weight="700">AI-assisted review</text>
+  <text x="721" y="157" fill="#91B2AA" font-family="Arial, sans-serif" font-size="11">Scoring details</text>
+  <path d="M721 173h168" stroke="#405D5B" />
+  <circle cx="727" cy="201" r="4" fill="#2DD4BF" />
+  <text x="740" y="205" fill="#C5E1DB" font-family="Arial, sans-serif" font-size="12">Eligibility</text>
+  <circle cx="727" cy="241" r="4" fill="#2DD4BF" />
+  <text x="740" y="245" fill="#C5E1DB" font-family="Arial, sans-serif" font-size="12">Qualification fit</text>
+  <circle cx="727" cy="281" r="4" fill="#2DD4BF" />
+  <text x="740" y="285" fill="#C5E1DB" font-family="Arial, sans-serif" font-size="12">Motivation fit</text>
+  <circle cx="727" cy="321" r="4" fill="#D8B56D" />
+  <text x="740" y="325" fill="#C5E1DB" font-family="Arial, sans-serif" font-size="12">Missing requirements</text>
+  <path d="M721 346h168" stroke="#405D5B" />
+  <rect x="720" y="366" width="170" height="78" rx="9" fill="#284846" />
+  <text x="735" y="390" fill="#BCE8DF" font-family="Arial, sans-serif" font-size="11" font-weight="700">Administrator review</text>
+  <text x="735" y="409" fill="#9DBDB6" font-family="Arial, sans-serif" font-size="10">AI assists ranking;</text>
+  <text x="735" y="424" fill="#9DBDB6" font-family="Arial, sans-serif" font-size="10">people update status.</text>
 </svg>

@@ -2,7 +2,11 @@ export type EducationRecord = {
   id: string;
   institution: string;
   degree: string;
-  expectedGraduation?: number;
+  yearlyGpa: {
+    year: number;
+    studyYear: number;
+    score: string;
+  }[];
 };
 
 export type ExperienceRecord = {

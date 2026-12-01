@@ -12,7 +12,6 @@ export type PersonalProfile = {
   location: string;
   university: string;
   degree: string;
-  expectedGraduation: number;
   socials: ProfileSocialLinks;
 };
 
@@ -23,7 +22,6 @@ export const profile: PersonalProfile = {
   location: "Fiji",
   university: "The University of the South Pacific",
   degree: "Bachelor of Software Engineering",
-  expectedGraduation: 2028,
   socials: {
     github: "https://github.com/v-i-s-h-a-n-t",
     linkedin: "https://www.linkedin.com/in/vishant-kumar-583b11330",

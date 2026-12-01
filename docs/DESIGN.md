@@ -18,15 +18,14 @@ animation, particle effects, and generic AI-generated hero designs.
 
 ## Project identity
 
-| Field               | Value                               |
-| ------------------- | ----------------------------------- |
-| Name                | Vishant Kumar                       |
-| Brand               | vk.                                 |
-| Role                | Software Engineering Student        |
-| Location            | Fiji                                |
-| University          | The University of the South Pacific |
-| Degree              | Bachelor of Software Engineering    |
-| Expected graduation | 2028                                |
+| Field      | Value                               |
+| ---------- | ----------------------------------- |
+| Name       | Vishant Kumar                       |
+| Brand      | vk.                                 |
+| Role       | Software Engineering Student        |
+| Location   | Fiji                                |
+| University | The University of the South Pacific |
+| Degree     | Bachelor of Software Engineering    |
 
 Only publish supplied or verified personal information. Do not invent project
 results, employment history, project details, social URLs, or academic details.
@@ -117,8 +116,9 @@ README. Keep categories readable on small screens and avoid repeating skills.
 
 ### 6. My Journey
 
-A minimal education timeline showing the supplied university, degree, and expected
-2028 graduation. Do not invent enrollment dates or additional milestones.
+A minimal education timeline showing the supplied university, degree, and
+yearly GPA: 4.31/4.5 in 2024, 4.5/4.5 in 2025, and 4.375/4.5 in 2026. Do not
+invent enrollment dates or additional milestones.
 
 ### 7. Contact
 

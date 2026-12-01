@@ -16,11 +16,16 @@ export function EducationTimeline({ entries }: { entries: EducationRecord[] }) {
               {entry.institution}
             </h3>
             <p className="text-base sm:text-lg">{entry.degree}</p>
-            {entry.expectedGraduation ? (
-              <p className="text-base text-muted-foreground sm:text-lg">
-                Expected graduation — {entry.expectedGraduation}
-              </p>
-            ) : null}
+            <ul
+              aria-label="Yearly GPA"
+              className="space-y-1 text-base text-muted-foreground sm:text-lg"
+            >
+              {entry.yearlyGpa.map(({ year, studyYear, score }) => (
+                <li key={year}>
+                  {year} · Year {studyYear} GPA: {score}/4.5
+                </li>
+              ))}
+            </ul>
           </div>
         </li>
       ))}

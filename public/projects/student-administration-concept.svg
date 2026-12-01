@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <title>Student Administration conceptual illustration</title>
+  <desc>Original concept art for Student Administration. It is not a screenshot of the application or a verified deployment diagram.</desc>
+  <rect x="10" y="10" width="940" height="520" rx="24" fill="#172425" stroke="#344447" stroke-width="2"/>
+  <rect x="30" y="30" width="900" height="480" rx="20" fill="#101819" stroke="#405D5B" stroke-width="2"/>
+  <rect x="54" y="54" width="852" height="54" rx="12" fill="#1C3031"/>
+  <rect x="72" y="72" width="18" height="18" rx="5" fill="#2DD4BF"/>
+  <text x="105" y="85" fill="#D9F1ED" font-family="Arial, sans-serif" font-size="21" font-weight="700">Student Administration</text>
+  <rect x="740" y="67" width="146" height="28" rx="14" fill="#284846"/>
+  <text x="813.0" y="86" fill="#A9E9DE" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">UI CONCEPT</text>
+  <rect x="54" y="130" width="172" height="344" rx="14" fill="#1B3031"/>
+  <rect x="70" y="144" width="140" height="36" rx="8" fill="#284846"/>
+  <text x="88" y="168" fill="#BFE5DE" font-family="Arial, sans-serif" font-size="15" font-weight="500">Students</text>
+  <rect x="70" y="198" width="140" height="36" rx="8" fill="#1B3031"/>
+  <text x="88" y="222" fill="#8CA9A3" font-family="Arial, sans-serif" font-size="15" font-weight="500">Classes</text>
+  <rect x="70" y="252" width="140" height="36" rx="8" fill="#1B3031"/>
+  <text x="88" y="276" fill="#8CA9A3" font-family="Arial, sans-serif" font-size="15" font-weight="500">Enrollment</text>
+  <rect x="70" y="306" width="140" height="36" rx="8" fill="#1B3031"/>
+  <text x="88" y="330" fill="#8CA9A3" font-family="Arial, sans-serif" font-size="15" font-weight="500">Marks</text>
+  <rect x="70" y="360" width="140" height="36" rx="8" fill="#1B3031"/>
+  <text x="88" y="384" fill="#8CA9A3" font-family="Arial, sans-serif" font-size="15" font-weight="500">Reports</text>
+  <text x="258" y="165" fill="#D8EBE7" font-family="Arial, sans-serif" font-size="23" font-weight="700">Student records</text>
+  <text x="258" y="190" fill="#83A49F" font-family="Arial, sans-serif" font-size="13" font-weight="500">Conceptual administration workspace</text>
+  <rect x="258" y="216" width="191" height="86" rx="12" fill="#203536"/>
+  <text x="275" y="243" fill="#8DBBB3" font-family="Arial, sans-serif" font-size="13" font-weight="500">Students</text>
+  <rect x="275" y="261" width="90" height="9" rx="4" fill="#2DD4BF"/>
+  <rect x="467" y="216" width="191" height="86" rx="12" fill="#203536"/>
+  <text x="484" y="243" fill="#8DBBB3" font-family="Arial, sans-serif" font-size="13" font-weight="500">Classes</text>
+  <rect x="484" y="261" width="90" height="9" rx="4" fill="#2DD4BF"/>
+  <rect x="676" y="216" width="191" height="86" rx="12" fill="#203536"/>
+  <text x="693" y="243" fill="#8DBBB3" font-family="Arial, sans-serif" font-size="13" font-weight="500">Reports</text>
+  <rect x="693" y="261" width="90" height="9" rx="4" fill="#2DD4BF"/>
+  <rect x="258" y="324" width="609" height="34" rx="8" fill="#1B2A2B"/>
+  <rect x="273" y="336" width="130" height="8" rx="4" fill="#9CC9C1"/>
+  <rect x="779" y="335" width="70" height="11" rx="5" fill="#2B615B"/>
+  <rect x="258" y="367" width="609" height="34" rx="8" fill="#1B2A2B"/>
+  <rect x="273" y="379" width="154" height="8" rx="4" fill="#9CC9C1"/>
+  <rect x="779" y="378" width="70" height="11" rx="5" fill="#2B615B"/>
+  <rect x="258" y="410" width="609" height="34" rx="8" fill="#1B2A2B"/>
+  <rect x="273" y="422" width="178" height="8" rx="4" fill="#9CC9C1"/>
+  <rect x="779" y="421" width="70" height="11" rx="5" fill="#2B615B"/>
+</svg>

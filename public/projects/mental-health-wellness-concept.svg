@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <title>Mental Health &amp; Wellness conceptual illustration</title>
+  <desc>Original concept art for Mental Health &amp; Wellness. It is not a screenshot of the application or a verified deployment diagram.</desc>
+  <rect x="10" y="10" width="940" height="520" rx="24" fill="#172425" stroke="#344447" stroke-width="2"/>
+  <rect x="30" y="30" width="900" height="480" rx="20" fill="#101819" stroke="#405D5B" stroke-width="2"/>
+  <rect x="54" y="54" width="852" height="54" rx="12" fill="#1C3031"/>
+  <rect x="72" y="72" width="18" height="18" rx="5" fill="#2DD4BF"/>
+  <text x="105" y="85" fill="#D9F1ED" font-family="Arial, sans-serif" font-size="21" font-weight="700">Mental Health &amp; Wellness</text>
+  <rect x="740" y="67" width="146" height="28" rx="14" fill="#284846"/>
+  <text x="813.0" y="86" fill="#A9E9DE" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">UI CONCEPT</text>
+  <rect x="58" y="132" width="844" height="332" rx="18" fill="#203536" stroke="#405D5B" stroke-width="2"/>
+  <rect x="58" y="132" width="844" height="49" rx="18" fill="#284443"/>
+  <text x="84" y="164" fill="#D8EBE7" font-family="Arial, sans-serif" font-size="21" font-weight="700">Wellness</text>
+  <text x="610" y="162" fill="#9CC9C1" font-family="Arial, sans-serif" font-size="13" font-weight="500">Home</text>
+  <text x="697" y="162" fill="#9CC9C1" font-family="Arial, sans-serif" font-size="13" font-weight="500">Explore</text>
+  <text x="790" y="162" fill="#9CC9C1" font-family="Arial, sans-serif" font-size="13" font-weight="500">About</text>
+  <text x="86" y="244" fill="#D8EBE7" font-family="Arial, sans-serif" font-size="27" font-weight="700">Mental health &amp; wellness</text>
+  <rect x="86" y="267" width="366" height="8" rx="4" fill="#72928D"/>
+  <rect x="86" y="285" width="294" height="8" rx="4" fill="#72928D"/>
+  <rect x="86" y="321" width="160" height="38" rx="9" fill="#2B615B"/>
+  <text x="166" y="346" fill="#C9F1E8" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">EXPLORE</text>
+  <rect x="520" y="214" width="321" height="194" rx="20" fill="#284846"/>
+  <circle cx="680" cy="312" r="67" fill="#245450" stroke="#65CDBD" stroke-width="3"/>
+  <path d="M628 322 C654 277 673 349 706 299 C721 278 739 297 744 314" stroke="#B6F0E7" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

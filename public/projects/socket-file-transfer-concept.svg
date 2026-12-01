@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <title>Socket File Transfer conceptual illustration</title>
+  <desc>Original concept art for Socket File Transfer. It is not a screenshot of the application or a verified deployment diagram.</desc>
+  <rect x="10" y="10" width="940" height="520" rx="24" fill="#172425" stroke="#344447" stroke-width="2"/>
+  <rect x="30" y="30" width="900" height="480" rx="20" fill="#101819" stroke="#405D5B" stroke-width="2"/>
+  <rect x="54" y="54" width="852" height="54" rx="12" fill="#1C3031"/>
+  <rect x="72" y="72" width="18" height="18" rx="5" fill="#2DD4BF"/>
+  <text x="105" y="85" fill="#D9F1ED" font-family="Arial, sans-serif" font-size="21" font-weight="700">Socket File Transfer</text>
+  <rect x="740" y="67" width="146" height="28" rx="14" fill="#284846"/>
+  <text x="813.0" y="86" fill="#A9E9DE" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">FLOW CONCEPT</text>
+  <rect x="92" y="181" width="272" height="220" rx="20" fill="#203536" stroke="#405D5B" stroke-width="2"/>
+  <rect x="596" y="181" width="272" height="220" rx="20" fill="#203536" stroke="#405D5B" stroke-width="2"/>
+  <text x="228" y="223" fill="#D8EBE7" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle">Server</text>
+  <text x="732" y="223" fill="#D8EBE7" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle">Client</text>
+  <rect x="162" y="257" width="132" height="100" rx="12" fill="#284846"/>
+  <text x="228" y="313" fill="#8FE9DC" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">FILE</text>
+  <rect x="666" y="257" width="132" height="100" rx="12" fill="#284846"/>
+  <text x="732" y="313" fill="#8FE9DC" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">FILE</text>
+  <path d="M390 292 L560 292" stroke="#2DD4BF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M546 277 L563 292 L546 307" stroke="#2DD4BF" stroke-width="5" stroke-linejoin="round" fill="none"/>
+  <rect x="425" y="243" width="96" height="28" rx="14" fill="#284846"/>
+  <text x="473.0" y="262" fill="#A9E9DE" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">TCP</text>
+  <text x="480" y="454" fill="#9BCBC2" font-family="Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle">Single-file transfer concept</text>
+</svg>

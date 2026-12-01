@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <title>Distributed Job Processing V2 conceptual illustration</title>
+  <desc>Original concept art for Distributed Job Processing V2. It is not a screenshot of the application or a verified deployment diagram.</desc>
+  <rect x="10" y="10" width="940" height="520" rx="24" fill="#172425" stroke="#344447" stroke-width="2"/>
+  <rect x="30" y="30" width="900" height="480" rx="20" fill="#101819" stroke="#405D5B" stroke-width="2"/>
+  <rect x="54" y="54" width="852" height="54" rx="12" fill="#1C3031"/>
+  <rect x="72" y="72" width="18" height="18" rx="5" fill="#2DD4BF"/>
+  <text x="105" y="85" fill="#D9F1ED" font-family="Arial, sans-serif" font-size="21" font-weight="700">Distributed Job Processing V2</text>
+  <rect x="740" y="67" width="146" height="28" rx="14" fill="#284846"/>
+  <text x="813.0" y="86" fill="#A9E9DE" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">SYSTEM CONCEPT</text>
+  <rect x="66" y="139" width="110" height="28" rx="14" fill="#284846"/>
+  <text x="121.0" y="158" fill="#A9E9DE" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">CLIENT</text>
+  <rect x="774" y="139" width="130" height="28" rx="14" fill="#284846"/>
+  <text x="839.0" y="158" fill="#A9E9DE" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">BOOTSTRAP</text>
+  <rect x="346" y="188" width="268" height="95" rx="18" fill="#203536" stroke="#2DD4BF" stroke-width="2"/>
+  <text x="480" y="225" fill="#D8EBE7" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">Coordinator</text>
+  <text x="480" y="252" fill="#9BCBC2" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">gRPC job dispatch</text>
+  <path d="M174 155 L346 220" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 8"/>
+  <path d="M774 155 L614 220" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 8"/>
+  <rect x="104" y="345" width="188" height="90" rx="16" fill="#203536" stroke="#405D5B" stroke-width="2"/>
+  <text x="198" y="384" fill="#D8EBE7" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Worker A</text>
+  <text x="198" y="409" fill="#8DBBB3" font-family="Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Tasks · state</text>
+  <path d="M480 283 L198 345" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+  <rect x="386" y="345" width="188" height="90" rx="16" fill="#203536" stroke="#405D5B" stroke-width="2"/>
+  <text x="480" y="384" fill="#D8EBE7" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Worker B</text>
+  <text x="480" y="409" fill="#8DBBB3" font-family="Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Tasks · state</text>
+  <path d="M480 283 L480 345" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+  <rect x="668" y="345" width="188" height="90" rx="16" fill="#203536" stroke="#405D5B" stroke-width="2"/>
+  <text x="762" y="384" fill="#D8EBE7" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Worker C</text>
+  <text x="762" y="409" fill="#8DBBB3" font-family="Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Tasks · state</text>
+  <path d="M480 283 L762 345" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+  <text x="480" y="475" fill="#83A49F" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="middle">Election · replication · failover</text>
+</svg>

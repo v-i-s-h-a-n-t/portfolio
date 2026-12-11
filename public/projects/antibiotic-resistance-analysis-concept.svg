@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <title>Antibiotic Resistance Analysis dashboard UI concept</title>
+  <desc>Original fictional dashboard concept illustrating data quality, resistance-analysis workflows, and model comparison. Contains no patient data or measured project results.</desc>
+  <rect x="10" y="10" width="940" height="520" rx="24" fill="#172425" stroke="#344447" stroke-width="2"/>
+  <rect x="30" y="30" width="900" height="480" rx="20" fill="#101819" stroke="#405D5B" stroke-width="2"/>
+  <rect x="54" y="54" width="852" height="54" rx="12" fill="#1C3031"/>
+  <rect x="72" y="72" width="18" height="18" rx="5" fill="#2DD4BF"/>
+  <text x="105" y="86" fill="#D9F1ED" font-family="Arial, sans-serif" font-size="20" font-weight="700">Resistance Analysis</text>
+  <rect x="740" y="67" width="146" height="28" rx="14" fill="#284846"/>
+  <text x="813" y="86" fill="#A9E9DE" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">UI CONCEPT</text>
+  <rect x="58" y="130" width="844" height="340" rx="16" fill="#1B2A2B" stroke="#405D5B" stroke-width="2"/>
+  <rect x="58" y="130" width="844" height="42" rx="16" fill="#203536"/>
+  <text x="80" y="158" fill="#D8EBE7" font-family="Arial, sans-serif" font-size="17" font-weight="700">Analysis workspace</text>
+  <rect x="76" y="190" width="244" height="112" rx="12" fill="#203536"/>
+  <text x="94" y="216" fill="#A9C3BE" font-family="Arial, sans-serif" font-size="12" font-weight="600">DATA QUALITY</text>
+  <text x="94" y="250" fill="#E2F3EF" font-family="Arial, sans-serif" font-size="20" font-weight="700">Clean and prepare</text>
+  <rect x="94" y="266" width="188" height="8" rx="4" fill="#344F4E"/>
+  <rect x="94" y="266" width="128" height="8" rx="4" fill="#2DD4BF"/>
+  <rect x="334" y="190" width="244" height="112" rx="12" fill="#203536"/>
+  <text x="352" y="216" fill="#A9C3BE" font-family="Arial, sans-serif" font-size="12" font-weight="600">ANALYSIS ARMS</text>
+  <text x="352" y="250" fill="#E2F3EF" font-family="Arial, sans-serif" font-size="18" font-weight="700">MDR · IPM · severity</text>
+  <text x="352" y="276" fill="#9CB5B0" font-family="Arial, sans-serif" font-size="13">Classification and regression</text>
+  <rect x="592" y="190" width="292" height="112" rx="12" fill="#203536"/>
+  <text x="610" y="216" fill="#A9C3BE" font-family="Arial, sans-serif" font-size="12" font-weight="600">MODEL COMPARISON</text>
+  <path d="M614 274 L858 274" stroke="#536F6C" stroke-width="1.5"/>
+  <path d="M614 238 L614 274" stroke="#536F6C" stroke-width="1.5"/>
+  <rect x="642" y="252" width="24" height="22" rx="4" fill="#2DD4BF"/>
+  <rect x="681" y="242" width="24" height="32" rx="4" fill="#78A9A1"/>
+  <rect x="720" y="249" width="24" height="25" rx="4" fill="#2DD4BF"/>
+  <rect x="759" y="235" width="24" height="39" rx="4" fill="#78A9A1"/>
+  <rect x="798" y="246" width="24" height="28" rx="4" fill="#2DD4BF"/>
+  <text x="746" y="293" fill="#88AAA4" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">Illustrative only</text>
+  <rect x="76" y="318" width="510" height="130" rx="12" fill="#203536"/>
+  <text x="96" y="344" fill="#D8EBE7" font-family="Arial, sans-serif" font-size="15" font-weight="600">Resistance profile exploration</text>
+  <rect x="96" y="360" width="466" height="30" rx="7" fill="#284443"/>
+  <text x="110" y="380" fill="#C6DCD7" font-family="Arial, sans-serif" font-size="12">Susceptibility patterns · clustering · review</text>
+  <rect x="96" y="400" width="466" height="30" rx="7" fill="#284443"/>
+  <text x="110" y="420" fill="#C6DCD7" font-family="Arial, sans-serif" font-size="12">Reproducible runs · saved model artifacts</text>
+  <rect x="600" y="318" width="284" height="130" rx="12" fill="#203536"/>
+  <text x="620" y="344" fill="#D8EBE7" font-family="Arial, sans-serif" font-size="15" font-weight="600">Careful by design</text>
+  <circle cx="628" cy="370" r="4" fill="#2DD4BF"/>
+  <text x="642" y="375" fill="#C6DCD7" font-family="Arial, sans-serif" font-size="12">Grouped data splits</text>
+  <circle cx="628" cy="397" r="4" fill="#2DD4BF"/>
+  <text x="642" y="402" fill="#C6DCD7" font-family="Arial, sans-serif" font-size="12">Leakage-aware features</text>
+  <circle cx="628" cy="424" r="4" fill="#2DD4BF"/>
+  <text x="642" y="429" fill="#C6DCD7" font-family="Arial, sans-serif" font-size="12">No patient data shown</text>
+</svg>

@@ -322,35 +322,118 @@
     background: var(--surface-secondary);
   }
 
-  .mdx-content .mdx-diagram__title {
+  .mdx-content .mdx-diagram__header {
+    display: grid;
+    gap: 0.5rem;
+    padding: 1.25rem;
     border-bottom: 1px solid var(--border);
-    padding: 0.625rem 0.875rem;
+    background: var(--card);
+  }
+
+  .mdx-content .mdx-diagram__badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--primary);
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .mdx-content .mdx-diagram__title {
+    color: var(--foreground);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .mdx-content .mdx-diagram__toolbar {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid var(--border);
+    background: var(--card);
     color: var(--muted-foreground);
-    font-size: 0.8125rem;
-    font-weight: 500;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+  }
+
+  .mdx-content .mdx-diagram__hint {
+    margin-right: auto;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+  }
+
+  .mdx-content .mdx-diagram__toolbar button {
+    display: grid;
+    min-width: 2.5rem;
+    min-height: 2.5rem;
+    place-items: center;
+    border-radius: 0.375rem;
+    cursor: pointer;
+  }
+
+  .mdx-content .mdx-diagram__toolbar button:hover {
+    background: var(--accent);
+    color: var(--primary);
+  }
+
+  .mdx-content .mdx-diagram__toolbar button:disabled {
+    opacity: 0.4;
+    cursor: default;
+  }
+
+  .mdx-content .mdx-diagram__toolbar output {
+    min-width: 3rem;
+    text-align: center;
+  }
+
+  .mdx-content .mdx-diagram__viewport {
+    overflow: auto;
+    background-color: var(--background);
+    background-image: radial-gradient(var(--border) 1px, transparent 1px);
+    background-size: 20px 20px;
+    overscroll-behavior-inline: contain;
   }
 
   .mdx-content .mdx-diagram__canvas {
-    display: grid;
     min-height: 8rem;
-    place-items: center;
-    overflow-x: auto;
-    padding: 1rem;
-    overscroll-behavior-inline: contain;
-    -webkit-overflow-scrolling: touch;
+    padding: 1.5rem;
   }
 
   .mdx-content .mdx-diagram__canvas svg {
     display: block;
-    max-width: 100%;
+    width: 100%;
+    max-width: none !important;
     height: auto;
+    margin-inline: auto;
+  }
+
+  .mdx-content .mdx-diagram__canvas .node rect {
+    rx: 8px;
+    ry: 8px;
+  }
+
+  .mdx-content .mdx-diagram__canvas .cluster rect {
+    rx: 12px;
+    ry: 12px;
   }
 
   .mdx-content .mdx-diagram__description,
-  .mdx-content .mdx-diagram__error {
-    margin-block: 0.625rem;
+  .mdx-content .mdx-diagram__status {
+    margin: 0;
+    padding: 1rem 1.25rem;
+    border-top: 1px solid var(--border);
+    background: var(--card);
     color: var(--muted-foreground);
     font-size: 0.875rem;
+    line-height: 1.7;
+  }
+
+  .mdx-content .mdx-diagram__source {
+    margin-top: 0.75rem;
   }
 
   .mdx-content .mdx-diagram__source summary {
@@ -370,14 +453,8 @@
       font-size: 0.75rem;
     }
 
-    .mdx-content .mdx-diagram__canvas {
-      justify-items: start;
-      padding: 0.75rem;
-    }
-
-    .mdx-content .mdx-diagram__canvas svg {
-      width: max(100%, 34rem);
-      max-width: none;
+    .mdx-content .mdx-diagram__hint {
+      max-width: 8rem;
     }
   }
 

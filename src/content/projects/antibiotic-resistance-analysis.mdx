@@ -1,9 +1,79 @@
 export const metadata = {
   title: "Antibiotic Resistance Analysis",
   slug: "antibiotic-resistance-analysis",
-  description: null,
-  category: null,
-  technologies: [],
+  description:
+    "A Python data-mining pipeline for antibiotic-resistance analysis, with leakage-controlled model comparisons, reproducible artifacts, and reporting.",
+  category: "Data science",
+  technologies: [
+    "Python",
+    "Pandas",
+    "NumPy",
+    "scikit-learn",
+    "Optuna",
+    "Matplotlib",
+    "Seaborn",
+  ],
   featured: false,
-  publicationStatus: "draft",
+  publicationStatus: "published",
+  repositoryUrl: "https://github.com/v-i-s-h-a-n-t/clanker-yoinked-my-pipeline",
 };
+
+## Overview
+
+A modular Python pipeline for exploring antibiotic-resistance patterns in bacterial-isolate data. It combines data cleaning, exploratory analysis, classification, regression, clustering, and report generation. The repository describes the implementation as in progress.
+
+## Architecture
+
+The `src/` library separates preprocessing, feature selection, model construction, tuning, evaluation, and artifact persistence. Thin `jobs/train.py` and `jobs/infer.py` entry points orchestrate training and inference. Raw data stays local; this portfolio includes only the technical workflow.
+
+The supervised analysis has four arms: multidrug-resistance classification, two imipenem-resistance classifications using different feature sets, and resistance-proportion regression. Additional modules explore resistance-profile clusters and outliers.
+
+## Technical diagrams
+
+<MermaidDiagram
+  title="From raw records to reproducible model comparisons"
+  description="Cleaning normalizes lab values and derives targets. Each analysis arm selects its allowed features and creates grouped train/test splits. Training-only preprocessing and Optuna tuning produce fitted pipelines, which are evaluated on held-out data and saved with JSON sidecars. Evaluation outputs feed figures and comparison tables."
+  code={`flowchart TB
+    subgraph Preparation["01 / Prepare and partition"]
+      Raw[("Local raw CSV")] --> Clean["Normalize values and derive targets"]
+      Clean --> Features["Select features for each analysis arm"]
+      Features --> Split["Grouped train and test split"]
+    end
+    subgraph Learning["02 / Fit on training data"]
+      Train["Training partition"] --> Tune["Preprocessing and Optuna cross-validation"]
+      Tune --> Models["Fitted model pipelines"]
+    end
+    Split --> Train
+    Split --> Test["Held-out test partition"]
+    Models --> Evaluate["Evaluate against baselines"]
+    Test --> Evaluate
+    subgraph Outputs["03 / Reproducible outputs"]
+      Evaluate --> Reports["Figures and comparison tables"]
+      Models --> Artifacts[("Model artifacts and JSON sidecars")]
+      Evaluate -->|metrics| Artifacts
+    end`}
+/>
+
+<MermaidDiagram
+  title="Inference with a saved pipeline"
+  description="The inference job loads a saved model and its required JSON sidecar. Raw input is cleaned, checked against the expected feature schema, and passed through the fitted pipeline without retraining. The job writes predictions and, when supported, class probabilities to CSV. Missing artifacts or invalid feature schemas stop the run."
+  code={`flowchart TB
+    Input[("Raw input CSV")] --> Clean["Clean and normalize input"]
+    Artifact[("Saved model and JSON sidecar")] --> Load["Load pipeline and schema"]
+    Clean --> Validate["Check expected feature schema"]
+    Load -->|expected features| Validate
+    Validate --> Predict["Run fitted pipeline"]
+    Load -->|frozen model| Predict
+    Predict --> Output[("Prediction CSV")]
+    Validate -.->|invalid input| Stop["Stop and log the issue"]`}
+/>
+
+## Reproducibility and validation
+
+Feature rules exclude identifiers and target-derived predictors. Grouped splits keep identical feature patterns together, and preprocessing is fitted on training data. Saved model sidecars record configuration and evaluation details; inference requires its sidecar and validates the expected features.
+
+The repository includes tests for preprocessing, feature leakage, grouped splits, tuning, clustering, and job hygiene. The project tests were not rerun as part of this portfolio update because the underlying dataset is local-only.
+
+## Source
+
+Architecture and diagrams are based on the [project README](https://github.com/v-i-s-h-a-n-t/clanker-yoinked-my-pipeline/blob/2df6b63dd0c228ffe2cacbad8e70706f8848413f/README.md) and the training and inference entry points at the same revision.

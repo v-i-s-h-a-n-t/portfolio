@@ -176,3 +176,18 @@ separate task. Before implementation is complete, verify both themes, mobile and
 desktop layouts, keyboard access, contrast, reduced motion, and comparison with
 the supplied screenshot. Follow the validation and atomic commit rules in
 `AGENTS.md` at each implementation checkpoint.
+
+## Technical diagrams
+
+Every published project includes at least one architecture or workflow diagram
+based on documented project behavior. Keep diagrams in project MDX content and
+render them through the shared Mermaid viewer. Group stages, label meaningful
+connections, and separate failure recovery or inference from the main flow when
+that improves readability. Avoid invented components, deployment counts, or
+performance results.
+
+Use theme-aware teal borders, neutral grouped surfaces, a subtle dotted canvas,
+and readable SVG labels. Provide zoom/reset controls, keyboard-accessible scrolling,
+a text description, and expandable source. Measure the mounted SVG bounds so all
+nodes remain visible. Check diagrams in both themes and at mobile and desktop
+widths, including after a theme change.

@@ -59,6 +59,7 @@ export function MermaidDiagram({
     const render = async () => {
       try {
         const { default: mermaid } = await import("mermaid");
+        await document.fonts.ready;
         if (cancelled) return;
         mermaid.initialize({
           startOnLoad: false,
@@ -75,9 +76,10 @@ export function MermaidDiagram({
           maxEdges: 500,
           suppressErrorRendering: true,
           theme: "base",
+          look: "classic",
+          htmlLabels: false,
           themeVariables: getThemeVariables(),
           flowchart: {
-            htmlLabels: false,
             curve: "basis",
             nodeSpacing: 36,
             rankSpacing: 48,
@@ -88,6 +90,17 @@ export function MermaidDiagram({
         if (cancelled) return;
         // Mermaid sanitizes its generated SVG under strict security level.
         diagram.innerHTML = svg;
+        // Measure the mounted drawing: inherited page styles can change Mermaid's
+        // initial bounds. Include every node and label with breathing room.
+        const drawing = diagram.querySelector("svg");
+        if (drawing) {
+          const bounds = drawing.getBBox();
+          const padding = 24;
+          drawing.setAttribute(
+            "viewBox",
+            `${bounds.x - padding} ${bounds.y - padding} ${bounds.width + padding * 2} ${bounds.height + padding * 2}`,
+          );
+        }
         setStatus("ready");
       } catch {
         if (!cancelled) setStatus("error");

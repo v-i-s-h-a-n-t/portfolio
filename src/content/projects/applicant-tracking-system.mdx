@@ -47,18 +47,27 @@ The project README identifies my role as Full-stack Developer. My public commits
 ## Technical diagram
 
 <MermaidDiagram
-  title="Documented application architecture"
-  description="Members and administrators authenticate through Entra ID. The Next.js app uses Prisma with Neon PostgreSQL and Cloudflare R2. Application submissions enqueue a trigger.dev worker that scores applications with Gemini and stores the results."
-  code={`flowchart LR
-    User[Student or administrator] --> Auth[Microsoft Entra ID]
-    Auth --> App[Next.js app and API]
-    App --> Prisma[Prisma]
-    Prisma --> DB[(Neon PostgreSQL)]
-    App --> R2[Cloudflare R2]
-    App --> Trigger[trigger.dev job]
-    Trigger --> Worker[Scoring worker]
-    Worker --> Gemini[Gemini via Vercel AI SDK]
-    Worker --> DB`}
+  title="Application submission and AI-assisted review"
+  description="Students and administrators sign in through Microsoft Entra ID. Next.js handles profiles, jobs, and applications; Prisma persists records in Neon PostgreSQL and files go to Cloudflare R2. Submissions start a trigger.dev scoring job. Gemini scoring results are saved for administrator review."
+  code={`flowchart TB
+    subgraph Access["01 / Identity and workspace"]
+      Users["Students and administrators"] -->|sign in| Entra["Microsoft Entra ID"]
+      Entra --> App["Next.js interface and API"]
+    end
+    subgraph Data["02 / Application data"]
+      Prisma["Prisma data access"] --> DB[("Neon PostgreSQL")]
+      Files[("Cloudflare R2 files")]
+    end
+    subgraph Scoring["03 / Background scoring"]
+      Trigger["trigger.dev job"] --> Worker["Scoring worker"]
+      Worker -->|evaluate application| AI["Gemini via Vercel AI SDK"]
+      AI -->|scoring response| Worker
+    end
+    App -->|records| Prisma
+    App -->|uploads| Files
+    App -->|application submitted| Trigger
+    Worker -->|save scores| DB
+    DB -->|applications and scores| Review["Administrator review"]`}
 />
 
 ## Testing

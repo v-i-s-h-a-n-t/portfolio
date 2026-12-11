@@ -44,18 +44,36 @@ The bootstrap service removes workers after missed heartbeats or repeated task t
 ## Technical diagram
 
 <MermaidDiagram
-  title="DistriLab job and recovery flow"
-  description="The client discovers workers through bootstrap, submits jobs to an elected coordinator, receives streamed progress, and continues after a follower recovers replicated job state."
-  code={`flowchart LR
-    Client[Client GUI] -->|discover| Bootstrap[Bootstrap membership service]
-    Bootstrap -->|membership stream| Workers[Worker overlay]
-    Workers -->|election flood| Leader[Coordinator]
-    Client -->|submit job| Leader
-    Leader -->|partitioned tasks| Workers
-    Workers -->|results| Leader
+  title="gRPC job execution and progress"
+  description="The bootstrap service tracks worker registration and heartbeats and streams membership. Workers elect a coordinator, which receives client jobs, dispatches partitions, and streams checkpoint-based progress. Job state is replicated to followers. Dashed arrows show election and replication rather than task execution."
+  code={`flowchart TB
+    subgraph Discovery["01 / Discovery and leadership"]
+      Bootstrap["Bootstrap membership service"] <-->|registration and heartbeats| Overlay["Worker overlay"]
+      Overlay -->|election flood and responses| Election["Coordinator election"]
+    end
+    Client["Client GUI"] -->|discover workers| Bootstrap
+    Client -->|submit job via gRPC| Leader["Elected coordinator"]
+    Election -.->|announce leader| Leader
+    subgraph Execution["02 / Task execution"]
+      Leader -->|partition and dispatch| Workers["Worker tasks"]
+      Workers -->|results and checkpoints| Leader
+    end
     Leader -->|stream progress| Client
-    Leader -->|replicate state| Followers[Follower nodes]
-    Followers -->|recover after failure| Leader`}
+    Leader -.->|replicate job state| Followers["Follower snapshots"]`}
+/>
+
+<MermaidDiagram
+  title="Coordinator failure and recovery"
+  description="After coordinator failure, workers elect a successor. The new coordinator collects peer snapshots, preserves completed results, reassigns running tasks, and resumes unfinished jobs. State is held in memory; losing every copy loses the job."
+  code={`flowchart TB
+    Failure["Coordinator failure"] --> Election["Elect a new coordinator"]
+    Election --> Snapshots["Collect peer snapshots"]
+    Snapshots --> Merge["Recover replicated job state"]
+    Merge --> Complete["Keep completed results"]
+    Merge --> Running["Reassign running tasks"]
+    Complete --> Resume["Resume unfinished jobs"]
+    Running --> Resume
+    Resume --> Progress["Continue client progress updates"]`}
 />
 
 ## Testing

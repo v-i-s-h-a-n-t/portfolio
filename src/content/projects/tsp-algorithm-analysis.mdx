@@ -24,3 +24,23 @@ This group project compares a genetic algorithm with the Held-Karp dynamic progr
 - Individual algorithm tests and empirical analysis.
 - JFreeChart visualizations of function calls and success rates.
 - Graphical comparison of algorithm performance across test cases.
+
+## Technical diagram
+
+<MermaidDiagram
+  title="Two approaches, one comparison workflow"
+  description="Test cases are evaluated with both the Genetic Algorithm and Held-Karp dynamic programming approach. Individual tests and empirical analysis feed JFreeChart comparisons of function calls and success rates. The diagram describes the comparison process, not a claim that either algorithm wins."
+  code={`flowchart TB
+    Cases["Traveling Salesman Problem test cases"] --> Genetic
+    Cases --> HeldKarp
+    subgraph Algorithms["01 / Algorithm comparison"]
+      Genetic["Genetic Algorithm"]
+      HeldKarp["Held-Karp dynamic programming"]
+    end
+    Genetic --> Tests["Individual tests and empirical analysis"]
+    HeldKarp --> Tests
+    subgraph Visualizations["02 / JFreeChart visualizations"]
+      Tests --> Calls["Function-call comparisons"]
+      Tests --> Success["Success-rate comparisons"]
+    end`}
+/>

@@ -18,3 +18,23 @@ export const metadata = {
 ## Overview
 
 The project demonstrates a client-server file transfer workflow using Python sockets. The source is available in its public GitHub repository.
+
+## Technical diagram
+
+<MermaidDiagram
+  title="Single-file transfer over TCP"
+  description="This high-level workflow follows the documented server-to-client direction: a Python server sends one file over a TCP connection to a Python client. It intentionally does not specify an undocumented wire format, encryption layer, or retry protocol."
+  code={`flowchart TB
+    subgraph ServerSide["01 / Server"]
+      Source[("Source file")] --> Server["Python socket server"]
+    end
+    subgraph Transport["02 / Network transport"]
+      Connection["TCP connection"]
+    end
+    subgraph ClientSide["03 / Client"]
+      Client["Python socket client"] --> Received[("Received file")]
+    end
+    Client -.->|connect| Server
+    Server -->|file bytes| Connection
+    Connection -->|receive bytes| Client`}
+/>

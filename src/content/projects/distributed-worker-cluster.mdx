@@ -37,24 +37,22 @@ My commits and source identify work on the RMI bootstrap service and worker inte
 ## Technical diagram
 
 <MermaidDiagram
-  title="Worker-cluster job flow"
-  description="A client discovers registered workers through the bootstrap service. Workers elect a coordinator through flooding and convergecast. The coordinator partitions a job, workers compute parts, and an aggregator returns validated results to the client."
-  code={`flowchart TD
-    Client[Client GUI] -->|discover workers| Bootstrap[Bootstrap RMI service]
-    Bootstrap --> WorkerA[Worker node A]
-    Bootstrap --> WorkerB[Worker node B]
-    WorkerA <--> WorkerB
-    WorkerA -->|flooding and convergecast| Election[Coordinator election]
-    WorkerB -->|flooding and convergecast| Election
-    Election --> Coordinator[Elected coordinator]
-    Client --> WorkerA
-    WorkerA --> Coordinator
-    Coordinator --> Partitioner[Work partitioner]
-    Partitioner --> WorkerA
-    Partitioner --> WorkerB
-    WorkerA --> Aggregator[Result aggregator]
-    WorkerB --> Aggregator
-    Aggregator --> Client`}
+  title="From worker discovery to aggregated results"
+  description="Workers register with the RMI bootstrap service and connect to an active peer. Flooding and convergecast elect a coordinator. The client discovers the cluster and submits a job to that coordinator, which partitions work across registered workers and aggregates validated partial results. The worker pool is a logical group, not a fixed node count."
+  code={`flowchart TB
+    subgraph Membership["01 / Membership and election"]
+      Bootstrap["Bootstrap and RMI registry"] -->|peer discovery| Overlay["Registered worker network"]
+      Overlay -->|flooding and convergecast| Election["Coordinator election"]
+    end
+    Client["Client GUI"] -->|discover workers| Bootstrap
+    Client -->|submit MAX, PRIMECOUNT or PRIMESUM| Coordinator["Elected coordinator"]
+    Election -.->|select leader| Coordinator
+    subgraph Execution["02 / Distributed execution"]
+      Coordinator -->|split job| Partition["Work partitioner"]
+      Partition -->|tasks via Java RMI| Pool["Worker pool"]
+      Pool -->|partial results| Aggregate["Validate and aggregate"]
+    end
+    Aggregate -->|job result| Client`}
 />
 
 ## Testing

@@ -18,3 +18,17 @@ export const metadata = {
 ## Overview
 
 The public repository describes this as a mental health and wellness web app for IS221 Assignment 2 at USP. Its source includes ASP.NET Web Forms and VB.NET files.
+
+## Technical diagram
+
+<MermaidDiagram
+  title="Web Forms presentation and server logic"
+  description="A high-level view of the documented ASP.NET Web Forms and VB.NET stack: the browser requests application pages, Web Forms works with server-side VB.NET code, and the server returns rendered content. This stack-level diagram does not assert undocumented database, authentication, or clinical functionality."
+  code={`flowchart TB
+    Browser["User browser"] -->|page request| Pages
+    subgraph Application["ASP.NET Web Forms application"]
+      Pages["Web Forms pages"] <-->|server-side processing| Code["VB.NET code"]
+      Pages --> HTML["Rendered page content"]
+    end
+    HTML -->|page response| Browser`}
+/>

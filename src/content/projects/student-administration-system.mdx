@@ -45,11 +45,20 @@ Public commit history records work on profile updates and subject create, read, 
 ## Technical diagram
 
 <MermaidDiagram
-  title="Documented system structure"
-  description="The Next.js frontend communicates with a Spring Boot backend. The backend uses PostgreSQL and JWT role-based authentication."
-  code={`flowchart LR
-    User[User] --> Frontend[Next.js frontend]
-    Frontend --> Backend[Spring Boot backend]
-    Backend --> Database[(PostgreSQL)]
-    Backend --> Auth[JWT role access]`}
+  title="Role-based student administration"
+  description="Users interact with a Next.js frontend. The Spring Boot API applies JWT role-based access to student and staff records, classes, enrollment, assessments, marks, and reports. PostgreSQL stores the application data. The grouped operations represent responsibilities, not separate deployed services."
+  code={`flowchart TB
+    subgraph Presentation["01 / Presentation"]
+      User["System user"] --> UI["Next.js and TypeScript frontend"]
+    end
+    subgraph Application["02 / Spring Boot backend"]
+      API["API requests"] --> Access["JWT role-based access"]
+      Access --> Records["Student and staff records"]
+      Access --> Teaching["Classes and enrollment"]
+      Access --> Results["Assessments, marks and reports"]
+    end
+    UI --> API
+    Records --> DB[("PostgreSQL")]
+    Teaching --> DB
+    Results --> DB`}
 />

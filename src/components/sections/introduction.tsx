@@ -20,10 +20,10 @@ export function Introduction() {
           <div className="space-y-4">
             <p className="text-lg text-muted-foreground">Hi, I&apos;m</p>
             <h1
-              className="font-heading text-4xl font-semibold tracking-[-0.045em]"
+              className="font-heading text-4xl tracking-[-0.02em]"
               id="introduction-heading"
             >
-              {profile.name}
+              <em>{profile.name}</em>
               <span className="text-primary">.</span>
             </h1>
             <p className="max-w-lg text-lg leading-relaxed text-muted-foreground">

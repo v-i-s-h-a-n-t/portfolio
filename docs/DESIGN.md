@@ -64,8 +64,10 @@ for large text. Essential controls and focus indicators need clear contrast.
 
 ## Typography
 
-Use Manrope for headings, Geist for body copy, and Geist Mono for small technical labels,
-metadata, and code. Use restrained weights and readable line lengths.
+Use Instrument Serif regular for headings and Instrument Serif italic for selective
+editorial emphasis. Use Geist for body copy and Geist Mono for small technical labels,
+metadata, and code. Keep italic emphasis brief and use restrained weights and readable
+line lengths.
 
 - Body: approximately 16px with 1.5–1.7 line height.
 - Main heading: approximately 28–36px, responsive without dominating the page.
@@ -167,7 +169,8 @@ for example in `src/content`. Keep approved public images and documents in
 
 Use Server Components by default. Isolate Client Components to theme controls,
 interactive navigation, and interactions that require browser state. Define theme
-tokens in `src/app/globals.css` and consume them consistently. Load the variable Manrope heading font alongside Geist and Geist Mono through
+tokens in `src/app/globals.css` and consume them consistently. Load Instrument Serif in
+regular and italic styles alongside Geist and Geist Mono through
 `next/font` for self-hosted, layout-stable typography. Read the installed Next.js guides before writing
 application code, as required by `AGENTS.md`.
 

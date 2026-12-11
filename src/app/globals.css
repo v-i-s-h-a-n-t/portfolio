@@ -11,7 +11,8 @@
   --color-illustration: var(--surface-illustration);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-  --font-heading: var(--font-manrope);
+  --font-heading: var(--font-instrument-serif);
+  --font-editorial-italic: var(--font-instrument-serif);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -138,8 +139,8 @@
   h2,
   h3 {
     font-family: var(--font-heading);
-    font-weight: 600;
-    letter-spacing: -0.02em;
+    font-weight: 400;
+    letter-spacing: -0.01em;
     text-wrap: balance;
   }
 
@@ -156,6 +157,13 @@
   h3 {
     font-size: 1.125rem;
     line-height: 1.4;
+  }
+
+  em,
+  .font-editorial-italic {
+    font-family: var(--font-editorial-italic);
+    font-style: italic;
+    font-weight: 400;
   }
 
   html {

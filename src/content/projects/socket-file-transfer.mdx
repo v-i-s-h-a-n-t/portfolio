@@ -34,7 +34,6 @@ The project demonstrates a client-server file transfer workflow using Python soc
     subgraph ClientSide["03 / Client"]
       Client["Python socket client"] --> Received[("Received file")]
     end
-    Client -.->|connect| Server
     Server -->|file bytes| Connection
     Connection -->|receive bytes| Client`}
 />

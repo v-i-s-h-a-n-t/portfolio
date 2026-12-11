@@ -406,7 +406,7 @@
   .mdx-content .mdx-diagram__canvas svg {
     display: block;
     width: 100%;
-    max-width: none !important;
+    max-width: none;
     height: auto;
     margin-inline: auto;
   }

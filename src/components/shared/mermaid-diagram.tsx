@@ -2,7 +2,7 @@
 
 import { useTheme } from "next-themes";
 import { Maximize, Minus, Plus, Workflow } from "lucide-react";
-import { useEffect, useId, useRef, useState } from "react";
+import { type CSSProperties, useEffect, useId, useRef, useState } from "react";
 
 type MermaidDiagramProps = {
   code: string;
@@ -96,6 +96,7 @@ export function MermaidDiagram({
         if (drawing) {
           const bounds = drawing.getBBox();
           const padding = 24;
+          drawing.style.maxWidth = `calc(${bounds.width + padding * 2}px * var(--diagram-zoom, 1))`;
           drawing.setAttribute(
             "viewBox",
             `${bounds.x - padding} ${bounds.y - padding} ${bounds.width + padding * 2} ${bounds.height + padding * 2}`,
@@ -177,7 +178,13 @@ export function MermaidDiagram({
             aria-roledescription="diagram"
             aria-busy={status === "loading"}
             className="mdx-diagram__canvas"
-            style={{ width: `${zoom}%`, minWidth: `${(36 * zoom) / 100}rem` }}
+            style={
+              {
+                width: `${zoom}%`,
+                minWidth: `${(36 * zoom) / 100}rem`,
+                "--diagram-zoom": zoom / 100,
+              } as CSSProperties
+            }
             ref={diagramRef}
             role="img"
           />

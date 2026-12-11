@@ -6,9 +6,15 @@ export function FeaturedProjects() {
   const featuredProjects = getFeaturedProjects();
 
   return (
-    <section aria-label="Selected work" className="space-y-6">
+    <section
+      id="selected-work"
+      aria-label="Selected work"
+      className="space-y-6"
+    >
       <SectionHeading
-        title="Selected Work"
+        eyebrow="01 / Selected work"
+        title="Ideas, put into practice."
+        description="A selection of software projects, from distributed systems to everyday applications."
         link={{ href: "/projects", label: "All projects" }}
       />
       {featuredProjects.length > 0 ? (

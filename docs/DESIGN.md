@@ -1,5 +1,15 @@
 # Portfolio Design Specification
 
+## December 2026 refinement
+
+The current revamp retains the compact teal engineering identity and verified
+content. Use an open introduction with a framed portrait, a primary anchor to
+selected work, and a separate education byline. Numbered monospace section labels
+create a consistent reading rhythm. Project cards use technology tags and an
+explicit exploration cue; toolkit categories sit directly in the section grid.
+Show yearly GPA in a responsive three-column summary and close with a tinted
+contact panel. Align the navigation to the same 1024px content container.
+
 ## Direction and reference
 
 Create an original, modern engineering portfolio with a compact, professional,

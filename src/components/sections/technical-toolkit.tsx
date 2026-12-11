@@ -4,11 +4,11 @@ import { skillCategories } from "@/data/skills";
 
 export function TechnicalToolkit() {
   return (
-    <section
-      aria-label="Technical toolkit"
-      className="space-y-6 rounded-lg border border-border bg-card p-5 sm:p-7"
-    >
-      <SectionHeading title="Technical Toolkit" />
+    <section aria-label="Technical toolkit" className="space-y-6">
+      <SectionHeading
+        eyebrow="02 / Technical toolkit"
+        title="The tools behind the work."
+      />
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
         {skillCategories.map((category) => (
           <SkillCategory category={category} key={category.id} />

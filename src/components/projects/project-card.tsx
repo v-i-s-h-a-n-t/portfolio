@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Layers3 } from "lucide-react";
+import { ArrowUpRight, Layers3 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import type { ProjectMetadata } from "@/types/project";
 
@@ -17,7 +17,7 @@ export function ProjectCard({
 }: ProjectCardProps) {
   const card = (
     <Card
-      className={`h-full gap-0 rounded-lg border border-border py-0 shadow-sm ring-0 ${
+      className={`h-full gap-0 overflow-hidden rounded-lg border border-border py-0 shadow-none ring-0 ${
         href
           ? "transition-[transform,border-color,box-shadow] duration-200 group-hover:-translate-y-0.5 group-hover:border-primary/50 group-hover:shadow-md group-focus-visible:-translate-y-0.5 group-focus-visible:border-primary/50 group-focus-visible:shadow-md motion-reduce:transform-none motion-reduce:transition-none"
           : ""
@@ -27,14 +27,14 @@ export function ProjectCard({
         <div className="relative aspect-video w-full overflow-hidden bg-illustration">
           <Image
             alt={project.image.alt}
-            className="object-cover"
+            className="object-cover transition-transform duration-500 group-hover:scale-[1.025] motion-reduce:transform-none"
             fill
             sizes="(min-width: 1088px) 480px, (min-width: 768px) 50vw, 100vw"
             src={project.image.src}
           />
         </div>
       ) : null}
-      <CardContent className="space-y-4 p-5">
+      <CardContent className="flex flex-1 flex-col gap-4 p-5 sm:p-6">
         <div
           className={
             variant === "compact" ? "flex items-start gap-3" : "space-y-2"
@@ -59,12 +59,23 @@ export function ProjectCard({
         {project.technologies.length > 0 ? (
           <ul
             aria-label="Technologies used"
-            className="flex flex-wrap gap-x-3 gap-y-1 text-sm font-medium text-primary"
+            className="mt-auto flex flex-wrap gap-2 font-mono text-xs text-muted-foreground"
           >
             {project.technologies.map((technology) => (
-              <li key={technology}>{technology}</li>
+              <li
+                className="rounded-md border border-border bg-background px-2 py-1"
+                key={technology}
+              >
+                {technology}
+              </li>
             ))}
           </ul>
+        ) : null}
+        {href ? (
+          <div className="flex items-center justify-between border-t border-border pt-4 text-sm font-medium text-primary">
+            <span>Explore project</span>
+            <ArrowUpRight className="size-4" aria-hidden="true" />
+          </div>
         ) : null}
       </CardContent>
     </Card>

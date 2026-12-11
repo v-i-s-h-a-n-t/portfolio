@@ -5,7 +5,7 @@ export function AcademicExcellenceBanner() {
   return (
     <Link
       aria-label="View academic achievements"
-      className="group flex items-center gap-4 rounded-lg border border-border bg-card px-5 py-5 text-foreground no-underline transition-colors hover:border-primary/50 hover:bg-secondary/50 hover:no-underline sm:gap-5 sm:px-7"
+      className="group flex items-center gap-4 rounded-lg border border-primary/20 bg-accent/40 px-5 py-5 text-foreground no-underline transition-colors hover:border-primary/50 hover:bg-secondary/50 hover:no-underline sm:gap-5 sm:px-7"
       href="/achievements"
     >
       <Trophy
@@ -15,12 +15,12 @@ export function AcademicExcellenceBanner() {
       />
       <div className="min-w-0">
         <h2
-          className="font-heading text-xl font-semibold tracking-tight sm:text-2xl"
+          className="font-heading text-base font-semibold tracking-tight sm:text-lg"
           id="academic-excellence-heading"
         >
           Academic Excellence
         </h2>
-        <p className="mt-1 text-base leading-relaxed text-muted-foreground sm:text-lg">
+        <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
           Most Outstanding Student — Software Engineering &amp; STEMP, 2025
         </p>
       </div>

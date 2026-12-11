@@ -13,7 +13,7 @@ export function SkillCategory({ category }: { category: SkillCategoryData }) {
   const Icon = categoryIcons[category.icon];
 
   return (
-    <Card className="gap-3 rounded-lg border border-border p-5 shadow-sm ring-0">
+    <Card className="gap-3 rounded-lg border border-border p-5 shadow-none ring-0">
       <div className="flex items-center gap-3">
         <Icon
           aria-hidden="true"
@@ -24,9 +24,16 @@ export function SkillCategory({ category }: { category: SkillCategoryData }) {
           {category.title}
         </h3>
       </div>
-      <p className="text-base leading-relaxed text-muted-foreground">
-        {category.technologies.join(" · ")}
-      </p>
+      <ul className="flex flex-wrap gap-2" aria-label={category.title}>
+        {category.technologies.map((technology) => (
+          <li
+            key={technology}
+            className="rounded-md border border-border bg-background px-2.5 py-1 font-mono text-xs text-muted-foreground"
+          >
+            {technology}
+          </li>
+        ))}
+      </ul>
     </Card>
   );
 }
